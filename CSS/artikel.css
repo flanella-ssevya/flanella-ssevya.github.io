@@ -1,0 +1,53 @@
+.articles {
+  display: flex;
+  justify-content: space-between; /* Mengatur agar rata kanan kiri */
+  flex-wrap: wrap; /* Memungkinkan card turun ke baris baru jika tidak cukup ruang */
+  margin-top: 10px;
+}
+.article {
+  width: calc(33.33% - 20px); /* Lebar card 33.33% dikurangi margin */
+  margin-bottom: 20px; /* Margin bawah untuk jarak antar baris */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f9f9f9;
+  box-sizing: border-box; /* Memastikan padding dan border tidak menambah lebar card */
+}
+.article img {
+  width: 50%;
+  height: auto;
+  display: block;
+}
+.article-content {
+  padding: 15px;
+}
+.article-title {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  color: #333;
+}
+.read-more {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+.contact-section {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+.contact-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
